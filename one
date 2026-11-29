@@ -1,0 +1,21 @@
+tl;dr. Loaded generate-fresh-ideas (single-file skill, no auxiliary files). Below is its current architecture—specify which sections, lenses, formatting rules, or triggers you want to modify.
+Current Specification: generate-fresh-ideas
+ * Description: Turn existing content into 5 entirely new creative concepts.
+ * Trigger Conditions (When to Use):
+   * User shares an article, tweet, blog post, quote, excerpt, notes, or transcript to repurpose or riff on.
+   * Explicit phrases: "remix this", "give me new angles on this", "what else can I make from this?", "spin this into something new", "build on this", or requests for a contrarian take / derivative ideas.
+ * Step 1 — Input Intake: Accepts URLs, pasted text, quotes/excerpts, video/podcast transcripts, or raw user notes.
+ * Step 2 — 5 Remix Lenses:
+   * 🔥 The Contrarian Take: Strongest defensible counter-argument; identifies weaknesses or missing nuance ("Everyone is saying X, but here's why Y might actually be true").
+   * 📖 The Personal Story Hook: First-person narrative springboard tied to lived experience with a lesson.
+   * 📊 The Data/Evidence Angle: Leads with research, case studies, or numbers (or flips to a human story if the source is already data-heavy).
+   * ✅ The Practical Playbook: Purely tactical, step-by-step checklist executable today.
+   * 🎯 The "What They Missed" Angle: Second-order consequence, edge case, or adjacent insight omitted by the original.
+ * Step 3 — Output Format: Markdown header (## Remix: [Original Content Title/Topic]) followed by 5 emoji-prefixed blocks, each containing a one-line pitch and a → 2–3 sentence expansion (plus story structure, evidence pointers, or rough step outline where applicable).
+ * Step 4 — Quality Rules:
+   * Deduplicate overlapping lenses (cut one and deepen the other).
+   * Contrarian takes must be genuinely defensible; story hooks must be broadly plausible; playbooks must be actionable today.
+   * Skip non-applicable lenses on thin inputs and state why.
+   * Immediately draft any remix in full if the user picks one.
+ * Gotchas: Quality scales with source depth; contrarian lens may clash with user views by design; data pointers are unverified suggestions; voice defaults to general conversational tone without a voice profile.
+What changes do you want to make—updating the trigger description, swapping or adding remix lenses, stripping the output template/emojis, tightening quality rules, or adding auxiliary reference files?

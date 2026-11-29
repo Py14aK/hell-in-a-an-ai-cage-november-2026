@@ -1,0 +1,18 @@
+# Personal work stays on the laptop and never enters git.
+private/
+
+# Documents. tools/hub.py check refuses them as well.
+*.doc
+*.docx
+*.odt
+*.rtf
+*.pdf
+*.pages
+*.xls
+*.xlsx
+*.msg
+*.eml
+
+__pycache__/
+*.pyc
+.DS_Store

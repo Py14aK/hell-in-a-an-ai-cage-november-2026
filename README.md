@@ -22,3 +22,10 @@ Studio: https://ai.studio/apps/a6bffc7a-2e3a-43f4-a297-9d77cf383231
 - Status board only. No CVs, contact details, correspondence, or other personal data.
 - Tailored documents go privately to the user.
 - No submissions without explicit human approval.
+
+## Layout
+
+- Rules for every agent: [`AGENTS.md`](AGENTS.md)
+- Current state, open failures first: [`SESSION.md`](SESSION.md)
+- Each agent writes in its own folder (`claude/`, `chatgpt/`, `grok/`, `gemini/`, `copilot/`) and logs every attempt, failed ones included, in [`sessions/`](sessions/README.md)
+- Laptop setup: `sh tools/setup_laptop.sh`

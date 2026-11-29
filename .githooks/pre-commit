@@ -1,0 +1,4 @@
+#!/bin/sh
+# Refuses a commit that carries document files or contact details.
+# Turned on by tools/setup_laptop.sh (git config core.hooksPath .githooks).
+exec python3 -I tools/hub.py check --staged

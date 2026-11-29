@@ -1,0 +1,8 @@
+{
+  "roots_per_factor": 240,
+  "product_roots": 480,
+  "mixed_vectors": 57600,
+  "reflection_checks": 57600,
+  "reflection_failures": 0,
+  "coordinate_scale": 2
+}

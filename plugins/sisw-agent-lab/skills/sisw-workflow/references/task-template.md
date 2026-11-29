@@ -1,4 +1,4 @@
-# Agent work order — [stable task ID]
+# Agent work order: [stable task ID]
 - Objective: [decision or testable result]
 - Owner/role: [agent or human]
 - Inputs: [source IDs, hashes, file paths, version]

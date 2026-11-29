@@ -1,0 +1,6 @@
+# SISW-001 agent contract
+A1 Mathematics: define lattice, Weyl action, admissible connection and curvature; prove or test invariants. A2 Architecture: canonical JSON records, source spans, typed edges and reified relationships, deterministic derived indexes. A3 Development: reproducible local prototype and tests. A4 Research: primary sources and higher-category coherence, discrete Morse/Schubert comparison with precise hypotheses. A5 Independent review: challenge arbitrary embeddings, run baseline and ablation, preserve failures. A6 Consolidation: review proposed patches, preserve original evidence, rebuild indexes and document decisions. Each role must return inputs, revision, executable checks or proof, observed output, unresolved claims and next action. No role may claim work performed by another role without inspecting evidence. Never invent source IDs or citations. Roles can be performed by one agent sequentially if no orchestration is available.
+
+
+## Repository rules
+Read specifications before edits. Run `npm test` and the independent Python check. Work on feature branches, keep canonical records private unless explicitly approved for publication, and never merge inferred links silently. Report command, observed result, limitations and next action. Do not confuse transport holonomy with truth. No independent agent has been launched.

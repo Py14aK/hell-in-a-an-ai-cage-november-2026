@@ -1,0 +1,7 @@
+# Mathematical specification v0.1
+
+Canonical graph records and reified relations are independent of the experimental geometry. IDs are unique across both; relations can target relations. Required source locators are not proof that the source supports the claim. Deterministic JSON serializes object keys and record/relation IDs; nested arrays retain order. UTF-8 SHA-256 identifies a serialized snapshot. No normalization beyond JSON serialization is implemented. No destructive consolidation or external execution is included.
+
+Use doubled integer coordinates for E8 roots: permutations of (±2,±2,0,...,0), and (±1,...,±1) with even negative count. Physical inner products are dot/4; reflection is v − (v·a/4)a. The product has 480 roots and 57,600 mixed norm-four vectors (not roots). An oriented transport is a pair of words in root reflections, applied in listed order. Inversion reverses the words; composition concatenates before then after. For a loop, compose oriented edge transports in traversal order. Identity is checked on roots embedded in each sector; these span the real space. Nonidentity holonomy detects an inconsistency of the chosen transport, not semantic contradiction. The semantic assignment, Bruhat grading and empirical value remain open.
+
+Cross-project relations require an explicit reviewed flag; this is a minimal data invariant, not authentication or a review workflow. Graph rebuild is deterministic on identical input and configuration. Store provenance before deriving indexes.

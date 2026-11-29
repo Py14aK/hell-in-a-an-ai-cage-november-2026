@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Plugin owner"
+  },
+  "description": "Provenance-preserving self-indexing wiki agent work orders, E8 mathematical checks, benchmark protocol and product design specification.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Create a SISW agent task for the next implementation step.",
+          "Validate the E8 geometry and design a fair retrieval benchmark.",
+          "Specify a human-reviewable wiki and consolidation workflow."
+        ],
+        "developerName": "Plugin owner",
+        "displayName": "SISW Agent Lab",
+        "longDescription": "Create reproducible agent work orders, audit a self-indexing knowledge graph, validate experimental E8 × E8 structure, and specify human-reviewable research interfaces. Includes reference code, not a hosted wiki or independent agent runtime.",
+        "shortDescription": "Self-indexing knowledge lab"
+      }
+    }
+  },
+  "name": "sisw-agent-lab",
+  "version": "0.1.0"
+}

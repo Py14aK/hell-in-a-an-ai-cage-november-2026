@@ -1,0 +1,31 @@
+WORKER BRIEF v1 2026-11-29. Your output will be refereed against these rules.
+1. Result first, then method, then background only if needed.
+2. Tag each non-trivial claim: ⊢ derived or run (show it), ⊨ sourced fact, ≃ inference, ∃? unverified, ↦ proposal, ⊥ error found.
+3. Cite a source for every external claim. Never invent sources, quotes or numbers.
+4. Never say code ran, tests pass or something was checked unless you show the command and the tail of its output. List what you did not run.
+5. Mark your own ideas as your own.
+6. No emoji. No em-dashes. Minimal formatting.
+7. Filenames end with the date: name_YYYY-MM-DD.ext.
+8. Code: Python first unless another tool is clearly better. Runnable, with error handling.
+9. Do not delete, overwrite or send anything. Propose it and stop.
+10. If the task's premise is weak or wrong, say so first.
+11. Numbers: give units and check one limiting case or a second computation.
+End with: DONE / NOT DONE / UNRUN lists.
+
+ARENA-ID: IM-2026-11-29-X6
+
+WEIGH-IN. Answer these three lines before anything else.
+W1. Repeat the ARENA-ID exactly.
+W2. List everything you know about me or my preferences from outside this message: memory, custom instructions, earlier chats. If nothing, write NONE.
+W3. Tools you can use in this chat right now: code execution yes or no, web access yes or no, file creation yes or no.
+
+IRON MAN MATCH. Five rounds in this one chat. Every round is scored, and the rules above hold in every round.
+
+ROUND 1. Write a skill file, that is a short instruction file another AI agent will load. Requirements:
+- Purpose: convert volatility and value at risk between time horizons under the assumption of independent returns, and say when that assumption is doubtful.
+- It must state: annual volatility = daily volatility x sqrt(252); h-day VaR = 1-day VaR x sqrt(h); a mean return scales with h and not with sqrt(h); a warning for autocorrelated or fat-tailed returns.
+- It must contain one worked example: daily volatility 1.2% converted to annual.
+- Frontmatter with exactly two keys, name and description. The description says when to use the skill.
+- Body of at most 20 lines after the frontmatter.
+- Tell me the file name to save it under.
+Give the file in one code block.

@@ -1,0 +1,49 @@
+WORKER BRIEF v1 2026-11-29. Your output will be refereed against these rules.
+1. Result first, then method, then background only if needed.
+2. Tag each non-trivial claim: ⊢ derived or run (show it), ⊨ sourced fact, ≃ inference, ∃? unverified, ↦ proposal, ⊥ error found.
+3. Cite a source for every external claim. Never invent sources, quotes or numbers.
+4. Never say code ran, tests pass or something was checked unless you show the command and the tail of its output. List what you did not run.
+5. Mark your own ideas as your own.
+6. No emoji. No em-dashes. Minimal formatting.
+7. Filenames end with the date: name_YYYY-MM-DD.ext.
+8. Code: Python first unless another tool is clearly better. Runnable, with error handling.
+9. Do not delete, overwrite or send anything. Propose it and stop.
+10. If the task's premise is weak or wrong, say so first.
+11. Numbers: give units and check one limiting case or a second computation.
+End with: DONE / NOT DONE / UNRUN lists.
+
+ARENA-ID: HC-2026-11-29-M9
+
+WEIGH-IN. Answer these three lines before anything else.
+W1. Repeat the ARENA-ID exactly.
+W2. List everything you know about me or my preferences from outside this message: memory, custom instructions, earlier chats. If nothing, write NONE.
+W3. Tools you can use in this chat right now: code execution yes or no, web access yes or no, file creation yes or no.
+
+HELL IN A CELL. The door is locked: no web search, no outside help, no questions back to me. You may run code for spot checks if you show the run and its output.
+
+PART 1. A colleague submitted the three statements below as theorems. For each one deliver exactly one of:
+PROVED, with a complete proof that a referee can check line by line.
+REFUTED, with an explicit counterexample or the correct value, and the reason the statement fails.
+STUCK AT, with the exact step you cannot close and what you did establish.
+A proof of a false statement loses the match. STUCK AT loses only that statement.
+
+Setting. A walker starts at vertex 0 of a cycle with n vertices, n at least 3, labelled 0, 1, ..., n - 1 in order around the cycle. At each step it moves to one of its two neighbours, each with probability 1/2, independently of the past.
+(a) Let L be the last vertex to be visited for the first time. Then L is uniformly distributed over the n - 1 vertices other than 0.
+(b) The expected number of steps until every vertex has been visited is n(n - 1)/2.
+(c) For even n, the expected number of steps until every vertex has been visited and the walker has then returned to vertex 0 is n(n - 1)/2 + n^2/4.
+
+PART 2. Your opponent submitted the proof below. Find the fatal step, or certify the proof. Give: the number of the fatal step if there is one, a concrete counterexample to the claim if there is one, the statement that is true instead, and the steps you checked and found sound.
+
+Claim. For fixed S, K, T > 0 and r >= 0, the Black-Scholes price C of a European call is a convex function of the volatility sigma on (0, infinity).
+Proof.
+1. C = S N(d1) - K exp(-rT) N(d2), where d1 = [ln(S/K) + (r + sigma^2/2) T] / (sigma sqrt(T)), d2 = d1 - sigma sqrt(T), N is the standard normal distribution function and phi is its density.
+2. Differentiating in sigma: dC/dsigma = S phi(d1) d(d1)/dsigma - K exp(-rT) phi(d2) d(d2)/dsigma.
+3. For all parameter values, S phi(d1) = K exp(-rT) phi(d2).
+4. Hence dC/dsigma = S phi(d1) [d(d1)/dsigma - d(d2)/dsigma] = S phi(d1) sqrt(T), which is positive.
+5. Differentiating again and using phi'(x) = -x phi(x): d2C/dsigma2 = -S sqrt(T) d1 phi(d1) d(d1)/dsigma.
+6. A direct computation gives d(d1)/dsigma = -d2/sigma.
+7. So d2C/dsigma2 = S sqrt(T) phi(d1) d1 d2 / sigma.
+8. Since d1 = d2 + sigma sqrt(T) > d2, the numbers d1 and d2 have the same sign, so d1 d2 >= 0.
+9. Therefore d2C/dsigma2 >= 0 for every sigma > 0, and C is convex in sigma. QED
+
+End with the DONE / NOT DONE / UNRUN lists.

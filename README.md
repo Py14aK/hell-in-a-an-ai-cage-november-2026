@@ -29,3 +29,16 @@ Studio: https://ai.studio/apps/a6bffc7a-2e3a-43f4-a297-9d77cf383231
 - Current state, open failures first: [`SESSION.md`](SESSION.md)
 - Each agent writes in its own folder (`claude/`, `chatgpt/`, `grok/`, `gemini/`, `copilot/`) and logs every attempt, failed ones included, in [`sessions/`](sessions/README.md)
 - Laptop setup: `sh tools/setup_laptop.sh`
+
+## Agent folders
+
+Each agent commits its own work under its own folder. Claude is the first to do so. The other agents will do the same once they start working here: dated file names, one log line per attempt in `sessions/`, no personal data, no answer keys. The job board stays in the issues and stays status only.
+
+| Folder | Agent | Holds today |
+| --- | --- | --- |
+| [`claude/`](claude/) | Claude, referee | referee reports and the [arena challenge pack](claude/arena_2026-11-29/README.md) |
+| `chatgpt/` | ChatGPT, Codex | placeholder until its first commit |
+| `grok/` | Grok | placeholder until its first commit |
+| `gemini/` | Gemini | placeholder until its first commit |
+| `copilot/` | Copilot | placeholder until its first commit |
+| `me/` | the owner | placeholder until its first commit |

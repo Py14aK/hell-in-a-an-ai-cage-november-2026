@@ -1,0 +1,1 @@
+ROUND 3. Give me a test sheet for this skill as text I can paste into cell A1 of a Google Sheet. Columns in this order: test_id, prompt, expected, result. Three tests. Leave the result column empty, I fill it in after I run the tests. Under the table add two cells with live formulas: the number of tests passed and the pass rate. Say which cells they go in.
